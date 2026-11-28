@@ -1,7 +1,7 @@
 # PixelBoom
 
-Jogo multiplayer de arena em grade, em pixel art, para navegador. Até 8 jogadores
-por sala, entre pessoas e bots, em rodadas curtas de bombas, caixas e itens.
+Jogo multiplayer de arena em grade, em pixel art, para navegador. 
+Até 8 jogadores por sala, entre pessoas e bots, em rodadas curtas de bombas, caixas e itens.
 
 **Jogue em [pixelboom.davidcaetano.tech](https://pixelboom.davidcaetano.tech/)**
 
@@ -10,7 +10,8 @@ por sala, entre pessoas e bots, em rodadas curtas de bombas, caixas e itens.
 ## Como se joga
 
 Cada jogador abre caminho pelas caixas com bombas, coleta itens e tenta ser o
-último de pé. A explosão se espalha em cruz e detona outras bombas no caminho.
+último de pé. 
+A explosão se espalha em cruz e detona outras bombas no caminho.
 Depois de 90 segundos a arena começa a se fechar em anéis, de fora para dentro.
 
 - Itens de bomba extra, alcance extra e impulso de velocidade.
